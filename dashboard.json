@@ -58,7 +58,7 @@
   },
   "cash": 99282.04,
   "closed_trades": 29,
-  "entries_blocked_through": "2026-12-01",
+  "entries_blocked_through": "2026-12-02",
   "equity": 99282.04,
   "equity_source": "alpaca_account",
   "fill_quality": {
@@ -229,24 +229,55 @@
   },
   "halt_flatten": false,
   "halted": false,
-  "last_signal_date": "2026-11-30",
-  "last_updated": "2026-12-01T16:09:47.111172-05:00",
+  "last_signal_date": "2026-12-01",
+  "last_updated": "2026-12-01T16:10:47.114518-05:00",
   "losses": 14,
   "mode": "paper",
   "open_position_count": 0,
   "open_positions": [],
   "paper_only": true,
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "rsi2": 4.21,
+      "signal_date": "2026-12-01",
+      "symbol": "KO"
+    },
+    {
+      "rsi2": 6.84,
+      "signal_date": "2026-12-01",
+      "symbol": "MSFT"
+    },
+    {
+      "rsi2": 9.61,
+      "signal_date": "2026-12-01",
+      "symbol": "ABBV"
+    },
+    {
+      "rsi2": 10.23,
+      "signal_date": "2026-12-01",
+      "symbol": "JNJ"
+    },
+    {
+      "rsi2": 11.7,
+      "signal_date": "2026-12-01",
+      "symbol": "WMT"
+    },
+    {
+      "rsi2": 14.3,
+      "signal_date": "2026-12-01",
+      "symbol": "ACN"
+    }
+  ],
   "pending_recovery_exits": [],
   "pnl_pct": -0.718,
   "realized_pnl": -735.66,
   "realized_pnl_cost_adj": -872.65,
   "regime": {
-    "as_of": "2026-11-30",
-    "risk_on": false,
-    "spy_close": 728.86,
-    "spy_regime_date": "2026-11-27",
-    "spy_sma200": 730.9633249999996
+    "as_of": "2026-12-01",
+    "risk_on": true,
+    "spy_close": 732.13,
+    "spy_regime_date": "2026-11-30",
+    "spy_sma200": 731.2445749999996
   },
   "status": "market_closed",
   "unrealized_pnl": 0.0,
