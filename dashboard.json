@@ -58,7 +58,7 @@
   },
   "cash": 99282.04,
   "closed_trades": 29,
-  "entries_blocked_through": "2026-12-03",
+  "entries_blocked_through": "2026-12-04",
   "equity": 99282.04,
   "equity_source": "alpaca_account",
   "fill_quality": {
@@ -229,24 +229,40 @@
   },
   "halt_flatten": false,
   "halted": false,
-  "last_signal_date": "2026-12-02",
-  "last_updated": "2026-12-03T16:09:29.203188-05:00",
+  "last_signal_date": "2026-12-03",
+  "last_updated": "2026-12-03T16:10:29.206915-05:00",
   "losses": 14,
   "mode": "paper",
   "open_position_count": 0,
   "open_positions": [],
   "paper_only": true,
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "rsi2": 6.1,
+      "signal_date": "2026-12-03",
+      "symbol": "AAPL"
+    },
+    {
+      "rsi2": 6.38,
+      "signal_date": "2026-12-03",
+      "symbol": "WMT"
+    },
+    {
+      "rsi2": 6.75,
+      "signal_date": "2026-12-03",
+      "symbol": "MSFT"
+    }
+  ],
   "pending_recovery_exits": [],
   "pnl_pct": -0.718,
   "realized_pnl": -735.66,
   "realized_pnl_cost_adj": -872.65,
   "regime": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "risk_on": true,
-    "spy_close": 739.16,
-    "spy_regime_date": "2026-12-01",
-    "spy_sma200": 731.5588749999997
+    "spy_close": 738.845,
+    "spy_regime_date": "2026-12-02",
+    "spy_sma200": 731.8658999999997
   },
   "status": "market_closed",
   "unrealized_pnl": 0.0,
