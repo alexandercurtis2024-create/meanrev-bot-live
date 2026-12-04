@@ -230,29 +230,13 @@
   "halt_flatten": false,
   "halted": false,
   "last_signal_date": "2026-12-03",
-  "last_updated": "2026-12-04T09:29:50.994131-05:00",
+  "last_updated": "2026-12-04T09:30:50.997973-05:00",
   "losses": 14,
   "mode": "paper",
   "open_position_count": 0,
   "open_positions": [],
   "paper_only": true,
-  "pending_entries": [
-    {
-      "rsi2": 6.1,
-      "signal_date": "2026-12-03",
-      "symbol": "AAPL"
-    },
-    {
-      "rsi2": 6.38,
-      "signal_date": "2026-12-03",
-      "symbol": "WMT"
-    },
-    {
-      "rsi2": 6.75,
-      "signal_date": "2026-12-03",
-      "symbol": "MSFT"
-    }
-  ],
+  "pending_entries": [],
   "pending_recovery_exits": [],
   "pnl_pct": -0.718,
   "realized_pnl": -735.66,
@@ -264,7 +248,7 @@
     "spy_regime_date": "2026-12-02",
     "spy_sma200": 731.8658999999997
   },
-  "status": "market_closed",
+  "status": "open",
   "unrealized_pnl": 0.0,
   "versions": {
     "config_hash": "b7a3e1e6b265",
