@@ -1,5 +1,5 @@
 {
-  "alert": "account read failed; entries blocked (alpaca request failed: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/account (Caused by ProxyError('Unable to",
+  "alert": null,
   "banner": "PAPER ONLY \u2014 MULTI-STOCK MEAN REVERSION \u00b7 ALPACA PAPER ACCOUNT \u00b7 NO REAL FUNDS",
   "broker": "alpaca-paper",
   "by_exit_reason": {
@@ -230,7 +230,7 @@
   "halt_flatten": false,
   "halted": false,
   "last_signal_date": "2026-12-23",
-  "last_updated": "2026-12-23T21:34:23.918909-05:00",
+  "last_updated": "2026-12-23T21:35:23.925476-05:00",
   "losses": 14,
   "mode": "paper",
   "open_position_count": 0,
