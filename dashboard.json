@@ -58,7 +58,7 @@
   },
   "cash": 99282.04,
   "closed_trades": 29,
-  "entries_blocked_through": "2026-12-28",
+  "entries_blocked_through": "2026-12-29",
   "equity": 99282.04,
   "equity_source": "alpaca_account",
   "fill_quality": {
@@ -229,24 +229,35 @@
   },
   "halt_flatten": false,
   "halted": false,
-  "last_signal_date": "2026-12-24",
-  "last_updated": "2026-12-28T16:09:35.432557-05:00",
+  "last_signal_date": "2026-12-28",
+  "last_updated": "2026-12-28T16:10:35.436015-05:00",
   "losses": 14,
   "mode": "paper",
   "open_position_count": 0,
   "open_positions": [],
   "paper_only": true,
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "rsi2": 9.76,
+      "signal_date": "2026-12-28",
+      "symbol": "MRNA"
+    },
+    {
+      "rsi2": 14.06,
+      "signal_date": "2026-12-28",
+      "symbol": "TSLA"
+    }
+  ],
   "pending_recovery_exits": [],
   "pnl_pct": -0.718,
   "realized_pnl": -735.66,
   "realized_pnl_cost_adj": -872.65,
   "regime": {
-    "as_of": "2026-12-24",
-    "risk_on": false,
-    "spy_close": 734.48,
-    "spy_regime_date": "2026-12-23",
-    "spy_sma200": 734.8148999999992
+    "as_of": "2026-12-28",
+    "risk_on": true,
+    "spy_close": 740.08,
+    "spy_regime_date": "2026-12-24",
+    "spy_sma200": 735.1599499999991
   },
   "status": "market_closed",
   "unrealized_pnl": 0.0,
