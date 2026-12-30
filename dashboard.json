@@ -230,7 +230,7 @@
   "halt_flatten": false,
   "halted": false,
   "last_signal_date": "2026-12-29",
-  "last_updated": "2026-12-30T09:29:40.234239-05:00",
+  "last_updated": "2026-12-30T09:30:40.767444-05:00",
   "losses": 14,
   "mode": "paper",
   "open_position_count": 0,
@@ -246,7 +246,7 @@
     "reason": "no prior SPY bar for regime",
     "risk_on": false
   },
-  "status": "market_closed",
+  "status": "open",
   "unrealized_pnl": 0.0,
   "versions": {
     "config_hash": "b7a3e1e6b265",
