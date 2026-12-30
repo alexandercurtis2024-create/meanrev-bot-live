@@ -58,7 +58,7 @@
   },
   "cash": 99282.04,
   "closed_trades": 29,
-  "entries_blocked_through": "2026-12-30",
+  "entries_blocked_through": "2026-12-31",
   "equity": 99282.04,
   "equity_source": "alpaca_account",
   "fill_quality": {
@@ -229,22 +229,45 @@
   },
   "halt_flatten": false,
   "halted": false,
-  "last_signal_date": "2026-12-29",
-  "last_updated": "2026-12-30T16:09:59.369430-05:00",
+  "last_signal_date": "2026-12-30",
+  "last_updated": "2026-12-30T16:10:59.373633-05:00",
   "losses": 14,
   "mode": "paper",
   "open_position_count": 0,
   "open_positions": [],
   "paper_only": true,
-  "pending_entries": [],
+  "pending_entries": [
+    {
+      "rsi2": 6.66,
+      "signal_date": "2026-12-30",
+      "symbol": "META"
+    },
+    {
+      "rsi2": 9.38,
+      "signal_date": "2026-12-30",
+      "symbol": "TXN"
+    },
+    {
+      "rsi2": 12.53,
+      "signal_date": "2026-12-30",
+      "symbol": "AAPL"
+    },
+    {
+      "rsi2": 13.12,
+      "signal_date": "2026-12-30",
+      "symbol": "PG"
+    }
+  ],
   "pending_recovery_exits": [],
   "pnl_pct": -0.718,
   "realized_pnl": -735.66,
   "realized_pnl_cost_adj": -872.65,
   "regime": {
-    "as_of": "2026-12-29",
-    "reason": "no prior SPY bar for regime",
-    "risk_on": false
+    "as_of": "2026-12-30",
+    "risk_on": true,
+    "spy_close": 736.21,
+    "spy_regime_date": "2026-12-29",
+    "spy_sma200": 735.944149999999
   },
   "status": "market_closed",
   "unrealized_pnl": 0.0,
