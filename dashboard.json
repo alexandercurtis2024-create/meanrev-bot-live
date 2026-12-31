@@ -230,34 +230,13 @@
   "halt_flatten": false,
   "halted": false,
   "last_signal_date": "2026-12-30",
-  "last_updated": "2026-12-31T09:29:32.016668-05:00",
+  "last_updated": "2026-12-31T09:30:32.021796-05:00",
   "losses": 14,
   "mode": "paper",
   "open_position_count": 0,
   "open_positions": [],
   "paper_only": true,
-  "pending_entries": [
-    {
-      "rsi2": 6.66,
-      "signal_date": "2026-12-30",
-      "symbol": "META"
-    },
-    {
-      "rsi2": 9.38,
-      "signal_date": "2026-12-30",
-      "symbol": "TXN"
-    },
-    {
-      "rsi2": 12.53,
-      "signal_date": "2026-12-30",
-      "symbol": "AAPL"
-    },
-    {
-      "rsi2": 13.12,
-      "signal_date": "2026-12-30",
-      "symbol": "PG"
-    }
-  ],
+  "pending_entries": [],
   "pending_recovery_exits": [],
   "pnl_pct": -0.718,
   "realized_pnl": -735.66,
@@ -269,7 +248,7 @@
     "spy_regime_date": "2026-12-29",
     "spy_sma200": 735.944149999999
   },
-  "status": "market_closed",
+  "status": "open",
   "unrealized_pnl": 0.0,
   "versions": {
     "config_hash": "b7a3e1e6b265",
